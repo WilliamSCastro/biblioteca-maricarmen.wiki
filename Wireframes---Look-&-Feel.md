@@ -14,6 +14,6 @@ https://app.visily.ai/projects/26474ce7-5db3-4c38-99c0-6d6ed3
 ![Dashboard CSV - Admin i Bibliotecari](https://github.com/user-attachments/assets/9caa0882-c276-44b0-aacd-5171057d3589)
 ![Admin Panel - Bibliotecari](https://github.com/user-attachments/assets/798cba70-4a9b-4a58-9ee2-8ae957e54004)
 ![Admin Panel - Admin](https://github.com/user-attachments/assets/88014030-02db-401b-880f-ccf4d3e3ecde)
-![Error 404](https://github.com/user
 ![Error 403](https://github.com/user-attachments/assets/741bfc86-e796-4c1d-b94a-6e464c8db6d5)
--attachments/assets/498b0f99-793d-49b5-a3c1-14d41e694c7a)
+![Error 404](https://github.com/user-attachments/assets/11932744-2f01-4877-a36b-14fb207d46d1)
+
