@@ -8,6 +8,9 @@ https://app.visily.ai/projects/26474ce7-5db3-4c38-99c0-6d6ed3
 ![Landing Page - Login](https://github.com/user-attachments/assets/ef6a688e-8f15-4fa1-a161-748592370188)
 ![Selection](https://github.com/user-attachments/assets/4b470c15-25b8-43ca-a218-40167b322113)
 ![Dashboard Perfil - Admin i Bibliotecari-1](https://github.com/user-attachments/assets/7d18f0b5-f98c-4d99-bcc2-b30c4496596a)
+
+Es pot veure una diferenciació entre el wireframe de l'usuari, que només podrà accedir al seu perfil. En canvi, bibliotecaris y administradors podrán accedir a vistes relatives a la importació de CSV i enllaç a l'administració de Django. 
+
 ![Dashboard Perfil - Admin i Bibliotecari](https://github.com/user-attachments/assets/77d70259-8ba7-4f9a-ad33-cdfe852cdcf3)
 ![Dashboard CSV - Admin i Bibliotecari](https://github.com/user-attachments/assets/9caa0882-c276-44b0-aacd-5171057d3589)
 ![Admin Panel - Bibliotecari](https://github.com/user-attachments/assets/798cba70-4a9b-4a58-9ee2-8ae957e54004)
