@@ -1,6 +1,6 @@
 # # 🧾 Format del fitxer CSV per a la importació d’usuaris
 
-Aquest fitxer permet carregar usuaris de forma massiva al sistema des del panell d’administració.
+Aquest fitxer permet carregar usuaris de forma massiva al sistema des del panell d’administració del frontend.
 
 ## 📄 Columnes requerides
 
