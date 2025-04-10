@@ -4,6 +4,15 @@ Hem agafat la mateixa font per als titols: Oswald, i una de les fonts més popul
 Enllaç a Visily:
 https://app.visily.ai/projects/26474ce7-5db3-4c38-99c0-6d6ed3
 
+Colors:
+
+![colors](https://github.com/user-attachments/assets/b0ca6593-0aa9-439a-a159-5f81f09bf2af)
+
+Tipografíes:
+
+![letra](https://github.com/user-attachments/assets/a516a1a4-ad68-470a-a34d-28357c1ab4e1)
+
+
 ![Landing Page - No Login](https://github.com/user-attachments/assets/9a5dfa2a-6812-4fdb-bf58-b69b27b6a0d9)
 ![Landing Page - Login](https://github.com/user-attachments/assets/ef6a688e-8f15-4fa1-a161-748592370188)
 ![Selection](https://github.com/user-attachments/assets/4b470c15-25b8-43ca-a218-40167b322113)
